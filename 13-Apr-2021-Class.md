@@ -1,0 +1,30 @@
+- https://www.google.com/search?q=google+app+script+read+email+content&oq=google+app+script+read+email+content&aqs=chrome..69i57j69i64.10614j0j7&sourceid=chrome&ie=UTF-8
+- https://stackoverflow.com/questions/30332670/how-to-read-all-emails-in-gmail-using-google-apps-script
+- https://www.practicalecommerce.com/capture-gmail-messages-in-a-google-sheet
+- https://developers.google.com/apps-script/reference/gmail
+- https://developers.google.com/apps-script/reference/gmail/gmail-message#getBody()
+- https://www.google.com/search?q=google+app+script+onselectionchange&oq=google+app+script+onselect&aqs=chrome.0.35i39j69i57j69i64.4599j0j7&sourceid=chrome&ie=UTF-8
+    - **https://developers.google.com/apps-script/guides/triggers**
+- https://www.google.com/search?q=google+app+script+select+part+of+document&oq=google+app+script+select+part+of+document&aqs=chrome..69i57j69i64.20243j0j7&sourceid=chrome&ie=UTF-8
+    - https://developers.google.com/apps-script/reference/document
+    - https://developers.google.com/apps-script/reference/document/body#getChild(Integer)
+- https://www.google.com/search?q=google+app+script+select+part+of+document&oq=google+app+script+select+part+of+document&aqs=chrome..69i57j69i64.20243j0j7&sourceid=chrome&ie=UTF-8
+- https://www.google.com/search?q=google+app+script+slides+get+element&oq=google+app+script+slides+get+element&aqs=chrome..69i57j69i64.13935j0j7&sourceid=chrome&ie=UTF-8
+    - https://developers.google.com/apps-script/guides/slides/selecting
+    - https://developers.google.com/apps-script/reference/slides/page-element
+- https://www.google.com/search?q=google+app+script+slides+get+header&oq=google+app+script+slides+get+header&aqs=chrome..69i57j69i64.18999j0j7&sourceid=chrome&ie=UTF-8
+    - https://developers.google.com/apps-script/reference/document/header-section#appendhorizontalrule
+    - https://developers.google.com/apps-script/reference/slides
+- https://www.google.com/search?q=google+app+script+slides+get+header+section&sxsrf=ALeKk00dNgwIjS_Z7HFJtkeUqUY3tXNFpA%3A1618303605414&ei=dVp1YLLhGLHUz7sPwLCfoAQ&oq=google+app+script+slides+get+header+section&gs_lcp=Cgdnd3Mtd2l6EAM6BwgAEEcQsANQsMwQWIHOEGD40RBoAnACeACAATyIAdoBkgEBNJgBAKABAaoBB2d3cy13aXrIAQjAAQE&sclient=gws-wiz&ved=0ahUKEwjy76fc6vrvAhUx6nMBHUDYB0QQ4dUDCA0&uact=5
+    - https://developers.google.com/apps-script/reference/document/header-section
+    - https://www.upbuild.io/blog/inject-google-sheets-data-into-slides/
+- https://www.google.com/search?q=google+app+script+calendar+event+type&oq=google+app+script+calendar+event+type&aqs=chrome..69i57j69i64.10049j0j7&sourceid=chrome&ie=UTF-8
+    - https://developers.google.com/apps-script/reference/calendar/calendar-event
+- https://www.google.com/search?q=google+app+script+calendar+invite+add+text&oq=google+app+script+calendar+invite+add+text&aqs=chrome..69i57j69i64.8889j0j7&sourceid=chrome&ie=UTF-8
+    - https://developers.google.com/apps-script/reference/calendar
+    - https://developers.google.com/apps-script/reference/calendar/calendar-event
+    - https://developers.google.com/apps-script/reference/calendar/calendar#createEvent(String,Date,Date,Object)
+    - https://developers.google.com/apps-script/reference/calendar/calendar#createEventFromDescription(String)
+    - **https://developers.google.com/apps-script/guides/triggers** [need to refresh the Google app (click the refresh button on the webpage) after adding the trigger function(s) to the App Script]
+- https://www.google.com/search?q=google+app+scripts+tutorials&oq=google+app+scripts+tutorials&aqs=chrome..69i57j0i10i22i30j69i64.7222j0j7&sourceid=chrome&ie=UTF-8
+    - https://developers.google.com/apps-script/articles/tutorials

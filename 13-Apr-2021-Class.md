@@ -24,7 +24,13 @@
     - https://developers.google.com/apps-script/reference/calendar
     - https://developers.google.com/apps-script/reference/calendar/calendar-event
     - https://developers.google.com/apps-script/reference/calendar/calendar#createEvent(String,Date,Date,Object)
-    - https://developers.google.com/apps-script/reference/calendar/calendar#createEventFromDescription(String)
+    - **https://developers.google.com/apps-script/reference/calendar/calendar#createEventFromDescription(String)**
     - **https://developers.google.com/apps-script/guides/triggers** [need to refresh the Google app (click the refresh button on the webpage) after adding the trigger function(s) to the App Script]
 - https://www.google.com/search?q=google+app+scripts+tutorials&oq=google+app+scripts+tutorials&aqs=chrome..69i57j0i10i22i30j69i64.7222j0j7&sourceid=chrome&ie=UTF-8
     - https://developers.google.com/apps-script/articles/tutorials
+****
+
+****Questions
+- How to use a selection in a Sheet to get the rows and columns dynamically for use in a Google App Script function? [use the `onSelectionChanged()` trigger]
+- How to change the text in a specific slide's header?
+- How to add a description to a Google Calendar invite? [use the options parameter in e.g. `createEvent()`. Also see https://developers.google.com/apps-script/reference/calendar/calendar#createEventFromDescription(String)]

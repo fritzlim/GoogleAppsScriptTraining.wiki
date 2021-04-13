@@ -30,7 +30,7 @@
     - https://developers.google.com/apps-script/articles/tutorials
 ****
 
-****Questions
+**Questions**
 - How to use a selection in a Sheet to get the rows and columns dynamically for use in a Google App Script function? [use the `onSelectionChanged()` trigger]
 - How to change the text in a specific slide's header?
 - How to add a description to a Google Calendar invite? [use the options parameter in e.g. `createEvent()`. Also see https://developers.google.com/apps-script/reference/calendar/calendar#createEventFromDescription(String)]
